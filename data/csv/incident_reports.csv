@@ -1,0 +1,13 @@
+incident_id,date,severity,category,description,affected_system,status,assigned_to,resolution_time_hours,root_cause
+INC-2024-001,2024-10-02,SEV3,malware,Malware detected on endpoint ws-eng-042,Workstation,resolved,Dave Kim,4.5,User downloaded unverified browser extension
+INC-2024-002,2024-10-05,SEV2,phishing,Targeted phishing campaign against Finance team,Email,resolved,Dave Kim,8.0,Spear phishing using compromised vendor email
+INC-2024-003,2024-10-12,SEV4,policy_violation,Employee accessed restricted share without authorization,File Server,resolved,Hank Wilson,2.0,Misconfigured folder permissions after migration
+INC-2024-004,2024-10-18,SEV1,data_breach,Suspected data exfiltration via unauthorized cloud storage,Cloud Storage,resolved,Dave Kim,24.0,Compromised service account credentials
+INC-2024-005,2024-10-25,SEV3,unauthorized_access,Multiple failed login attempts from foreign IP,VPN Gateway,resolved,Hank Wilson,1.5,Credential stuffing attack using leaked database
+INC-2024-006,2024-11-01,SEV4,vulnerability,Critical CVE found in production dependency,Web Application,resolved,Karen Davis,6.0,Outdated npm package with known RCE vulnerability
+INC-2024-007,2024-11-08,SEV2,ddos,DDoS attack targeting public API endpoints,API Gateway,resolved,Frank O'Brien,3.0,Volumetric UDP flood from botnet
+INC-2024-008,2024-11-15,SEV3,insider_threat,Unusual data download pattern from departing employee,Data Warehouse,investigating,Dave Kim,,Employee downloaded 2.3GB of customer data before resignation notice
+INC-2024-009,2024-11-22,SEV4,misconfiguration,S3 bucket temporarily publicly accessible,AWS S3,resolved,Leo Brown,1.0,Terraform state drift after manual console change
+INC-2024-010,2024-12-01,SEV2,ransomware,Ransomware attempt blocked by EDR,Workstation,resolved,Dave Kim,2.0,WannaCry variant delivered via USB device
+INC-2024-011,2024-12-05,SEV3,phishing,Internal phishing simulation - 12% click rate,Email,resolved,Iris Nguyen,0.5,Quarterly phishing test results
+INC-2024-012,2024-12-10,SEV4,compliance,Audit log gap detected for 48-hour window,SIEM,resolved,Hank Wilson,4.0,Log collector service crashed and was not monitored

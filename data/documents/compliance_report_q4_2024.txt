@@ -1,0 +1,83 @@
+AcmeCorp Quarterly Compliance Report
+Q4 2024 | Classification: RESTRICTED | Owner: Compliance Team
+
+EXECUTIVE SUMMARY
+This report covers AcmeCorp's regulatory compliance posture for Q4 2024. Overall compliance score improved to 94.2% from 91.8% in Q3. Three critical findings were remediated and two new medium-risk findings were identified.
+
+1. REGULATORY FRAMEWORK STATUS
+
+1.1 SOX Compliance
+Status: COMPLIANT
+- All financial controls tested and validated
+- 2 minor deficiencies identified in access provisioning; remediated by Nov 15
+- External audit scheduled for February 2025
+
+1.2 GDPR
+Status: COMPLIANT WITH OBSERVATIONS
+- Data Subject Access Requests (DSARs) processed within 25-day average (requirement: 30 days)
+- Data Processing Agreement (DPA) updates completed for 48 of 52 vendors
+- 4 remaining vendors have DPA updates in progress, ETA: January 2025
+- Cookie consent banner updated to comply with latest EDPB guidance
+
+1.3 HIPAA (Health Plan Data)
+Status: COMPLIANT
+- Annual risk assessment completed October 2024
+- Business Associate Agreements current for all health plan vendors
+- Employee PHI access limited to Benefits team (3 individuals)
+
+1.4 PCI DSS v4.0
+Status: IN PROGRESS
+- Migration to PCI DSS v4.0 controls 72% complete
+- Key gap: Web application firewall (WAF) rule updates pending
+- Deadline: March 2025
+
+2. AUDIT FINDINGS
+
+2.1 Critical Findings (Remediated)
+CF-2024-001: Stale admin accounts not deprovisioned within SLA
+- Root cause: Manual offboarding process missed 3 accounts
+- Remediation: Automated deprovisioning via SCIM integrated with HR system
+- Status: CLOSED (Oct 22, 2024)
+
+CF-2024-002: Unencrypted PII in staging database
+- Root cause: Database clone script did not apply encryption
+- Remediation: Clone script updated; all staging data now encrypted or anonymized
+- Status: CLOSED (Nov 5, 2024)
+
+CF-2024-003: Missing audit logs for privileged access
+- Root cause: Log forwarding misconfiguration after SIEM migration
+- Remediation: Log pipeline rebuilt and validated; 30-day backfill completed
+- Status: CLOSED (Nov 18, 2024)
+
+2.2 Medium-Risk Findings (Open)
+MF-2024-008: Vendor risk assessment overdue for 6 third-party SaaS vendors
+- Owner: Procurement team
+- ETA: January 31, 2025
+
+MF-2024-009: Employee security awareness training completion at 87% (target: 95%)
+- Owner: HR / InfoSec
+- ETA: December 31, 2024
+
+3. DATA RETENTION
+
+3.1 Records Purged This Quarter
+- 142,000 expired session logs (>12 months)
+- 8,200 inactive user records (>24 months, no login)
+- 34 obsolete project repositories
+
+3.2 Retention Exceptions
+- Litigation hold active for Project Falcon data (legal case pending)
+- Regulatory hold on Q2 2023 financial data (SOX audit reference)
+
+4. RISK REGISTER UPDATES
+Total risks tracked: 47
+- Critical: 0 (down from 3)
+- High: 4 (unchanged)
+- Medium: 12 (up from 10)
+- Low: 31 (down from 34)
+
+5. NEXT QUARTER PRIORITIES
+- Complete PCI DSS v4.0 migration
+- Finalize remaining vendor DPAs
+- Conduct tabletop incident response exercise
+- Achieve 95% security training completion

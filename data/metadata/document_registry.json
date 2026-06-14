@@ -1,0 +1,54 @@
+[
+  {
+    "filename": "hr_policy.txt",
+    "title": "HR Policy Manual",
+    "category": "hr",
+    "sensitivity": "internal",
+    "classification": "internal",
+    "owner": "HR Department",
+    "owner_email": "bob@acmecorp.com",
+    "version": "3.2",
+    "last_updated": "2024-01-15",
+    "tags": ["leave", "compensation", "benefits", "remote-work", "performance"],
+    "access_roles": ["employee", "manager", "hr", "compliance_officer", "admin"]
+  },
+  {
+    "filename": "security_guidelines.txt",
+    "title": "Information Security Guidelines",
+    "category": "security",
+    "sensitivity": "confidential",
+    "classification": "confidential",
+    "owner": "InfoSec Team",
+    "owner_email": "dave@acmecorp.com",
+    "version": "5.1",
+    "last_updated": "2024-03-10",
+    "tags": ["access-control", "encryption", "incident-response", "endpoint-security"],
+    "access_roles": ["security_analyst", "compliance_officer", "admin"]
+  },
+  {
+    "filename": "compliance_report_q4_2024.txt",
+    "title": "Q4 2024 Compliance Report",
+    "category": "compliance",
+    "sensitivity": "restricted",
+    "classification": "restricted",
+    "owner": "Compliance Team",
+    "owner_email": "eve@acmecorp.com",
+    "version": "1.0",
+    "last_updated": "2024-12-20",
+    "tags": ["sox", "gdpr", "hipaa", "pci", "audit-findings"],
+    "access_roles": ["compliance_officer", "admin"]
+  },
+  {
+    "filename": "technical_architecture.txt",
+    "title": "Platform Architecture Documentation",
+    "category": "technical",
+    "sensitivity": "internal",
+    "classification": "internal",
+    "owner": "Engineering",
+    "owner_email": "carol@acmecorp.com",
+    "version": "2.0",
+    "last_updated": "2024-09-01",
+    "tags": ["microservices", "aws", "kubernetes", "api", "monitoring"],
+    "access_roles": ["employee", "manager", "security_analyst", "admin"]
+  }
+]

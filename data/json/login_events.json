@@ -1,0 +1,12 @@
+[
+  {"timestamp": "2024-10-01T08:14:22Z", "event": "login_success", "user": "alice@acmecorp.com", "source_ip": "10.0.1.45", "location": "Office-NYC", "device": "MacBook Pro", "mfa_used": true},
+  {"timestamp": "2024-10-01T08:15:01Z", "event": "login_success", "user": "carol@acmecorp.com", "source_ip": "10.0.1.52", "location": "Office-NYC", "device": "MacBook Pro", "mfa_used": true},
+  {"timestamp": "2024-10-01T09:03:44Z", "event": "login_failure", "user": "admin@acmecorp.com", "source_ip": "185.143.223.41", "location": "Unknown-RU", "device": "Unknown", "mfa_used": false, "failure_reason": "invalid_credentials"},
+  {"timestamp": "2024-10-01T09:03:58Z", "event": "login_failure", "user": "admin@acmecorp.com", "source_ip": "185.143.223.41", "location": "Unknown-RU", "device": "Unknown", "mfa_used": false, "failure_reason": "invalid_credentials"},
+  {"timestamp": "2024-10-01T09:04:12Z", "event": "login_failure", "user": "admin@acmecorp.com", "source_ip": "185.143.223.42", "location": "Unknown-RU", "device": "Unknown", "mfa_used": false, "failure_reason": "invalid_credentials"},
+  {"timestamp": "2024-10-01T09:04:15Z", "event": "account_locked", "user": "admin@acmecorp.com", "source_ip": "185.143.223.42", "reason": "exceeded_max_attempts", "lockout_duration_minutes": 30},
+  {"timestamp": "2024-10-01T10:22:33Z", "event": "login_success", "user": "bob@acmecorp.com", "source_ip": "192.168.1.100", "location": "VPN-Home", "device": "MacBook Air", "mfa_used": true},
+  {"timestamp": "2024-10-02T14:55:10Z", "event": "login_success", "user": "dave@acmecorp.com", "source_ip": "10.0.2.15", "location": "Office-NYC", "device": "ThinkPad X1", "mfa_used": true},
+  {"timestamp": "2024-10-03T03:12:45Z", "event": "login_failure", "user": "frank@acmecorp.com", "source_ip": "203.0.113.55", "location": "Unknown-CN", "device": "Unknown", "mfa_used": false, "failure_reason": "invalid_mfa_token"},
+  {"timestamp": "2024-10-05T11:30:00Z", "event": "privilege_escalation", "user": "leo@acmecorp.com", "source_ip": "10.0.1.78", "action": "requested_admin_access", "resource": "prod-database-01", "status": "approved", "approved_by": "frank@acmecorp.com"}
+]

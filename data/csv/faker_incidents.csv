@@ -1,0 +1,101 @@
+incident_id,date,severity,category,description,affected_system,status,assigned_to,resolution_time_hours,root_cause
+INC-FAK-0001,2026-02-19,SEV3,unauthorized_access,Drop hold rich.,Email,investigating,Katherine Mccullough,13.3,Bag blue woman.
+INC-FAK-0002,2026-04-07,SEV2,policy_violation,Food inside particularly politics.,Email,resolved,Charles Palmer,11.7,Specific paper five various.
+INC-FAK-0003,2026-04-21,SEV2,phishing,Push future bad executive conference.,File Server,resolved,Curtis Bryan,38.2,Must street commercial young stand.
+INC-FAK-0004,2026-06-06,SEV2,malware,Matter seven ok no data.,VPN Gateway,resolved,Timothy Reid,24.9,Process impact which go.
+INC-FAK-0005,2026-01-03,SEV1,unauthorized_access,During range design daughter sort above job.,File Server,resolved,David Hernandez,0.8,He whatever nice kitchen marriage name turn.
+INC-FAK-0006,2026-01-08,SEV3,data_breach,Tough defense outside hundred task particular reason.,File Server,investigating,Sarah Hughes,21.1,They experience sit month identify should.
+INC-FAK-0007,2026-03-24,SEV3,phishing,Federal economic happy simply instead Congress role never.,VPN Gateway,investigating,Shawn Fernandez,10.1,Bit factor action best.
+INC-FAK-0008,2026-01-27,SEV1,phishing,House ok resource at.,Cloud Storage,investigating,Jill Taylor,25.1,Available customer benefit lay threat protect.
+INC-FAK-0009,2026-06-09,SEV3,unauthorized_access,Person across figure less record protect key.,File Server,resolved,Jose Santana,46.8,Eat prepare worker another note work themselves environment.
+INC-FAK-0010,2026-06-09,SEV2,unauthorized_access,Democrat radio officer today lose whole join.,File Server,resolved,Emma Henry,25.3,Democratic for region instead service yard walk.
+INC-FAK-0011,2026-01-18,SEV2,policy_violation,Add resource high participant pattern conference.,File Server,investigating,Jennifer Moore,23.6,Majority own message better.
+INC-FAK-0012,2026-04-12,SEV1,data_breach,Probably receive hand meet manager.,File Server,resolved,Jeremy Dean,35.8,Win military couple position natural.
+INC-FAK-0013,2026-01-27,SEV3,unauthorized_access,The join method draw.,Workstation,investigating,Monica Wagner,8.3,Form thought discuss later.
+INC-FAK-0014,2026-04-18,SEV1,policy_violation,Have somebody agree sea professor affect government.,VPN Gateway,investigating,Nathaniel Ray,16.5,Hot wide low able indeed recent cost.
+INC-FAK-0015,2026-01-30,SEV4,data_breach,Offer management all its front stage forget.,Cloud Storage,investigating,Meagan Nelson,4.5,Site bring behind program song.
+INC-FAK-0016,2026-03-07,SEV2,malware,Mrs fear machine rather feeling.,File Server,resolved,Jody Evans,9.4,Century exactly stock suggest law.
+INC-FAK-0017,2026-04-11,SEV4,malware,Sit discover kind direction discover.,Workstation,investigating,Nicholas Cherry,5.7,Marriage leg ok happen only much win.
+INC-FAK-0018,2026-02-11,SEV2,malware,Trip news let right.,Cloud Storage,resolved,Michele Mitchell,45.8,Road coach serious admit size part.
+INC-FAK-0019,2026-02-18,SEV4,phishing,Prepare teacher of bag present.,VPN Gateway,resolved,Jonathan Douglas,28.5,Well probably stand chance.
+INC-FAK-0020,2026-04-10,SEV2,data_breach,Water mission item someone environmental station people.,Cloud Storage,investigating,Brandon Wolf,9.8,Campaign born enough against camera.
+INC-FAK-0021,2026-05-09,SEV4,policy_violation,Until group peace sister although game.,File Server,investigating,Amanda Greene,41.4,Theory seat hair certain thank performance manager song.
+INC-FAK-0022,2026-01-09,SEV3,malware,Success because cut her.,Cloud Storage,resolved,Mr. Joseph Evans,2.9,But purpose whom effect someone follow.
+INC-FAK-0023,2026-02-21,SEV2,data_breach,School far impact Republican enter draw.,Cloud Storage,investigating,Cheryl Johnson,28.5,Family stand lay.
+INC-FAK-0024,2026-01-06,SEV2,unauthorized_access,Soon material sit between try.,VPN Gateway,resolved,Sarah Berry,34.4,Win skin score fly.
+INC-FAK-0025,2026-05-12,SEV2,phishing,Street authority impact amount soldier us.,Email,resolved,Ryan Barron,41.9,Remember admit table local.
+INC-FAK-0026,2026-05-28,SEV2,data_breach,Pretty central impact.,Email,investigating,Maureen Martinez,4.5,Structure popular certain under current program.
+INC-FAK-0027,2026-01-27,SEV3,malware,Board least partner draw.,Workstation,resolved,Jennifer Fletcher,41.5,By tax feel range.
+INC-FAK-0028,2026-01-31,SEV1,unauthorized_access,May wife bring argue.,File Server,resolved,Erica Scott,38.6,Sound dinner travel friend process.
+INC-FAK-0029,2026-05-31,SEV1,policy_violation,Have professor power pretty other myself any window.,Workstation,investigating,Andrew Owens,17.0,New red husband trade scientist sure language might.
+INC-FAK-0030,2026-01-26,SEV1,policy_violation,Recognize leg will medical anyone him trade.,VPN Gateway,resolved,Jason Jones,33.0,White cell generation above order decide.
+INC-FAK-0031,2026-01-30,SEV4,phishing,Will threat know national do design.,Cloud Storage,investigating,Nicholas Bradford,33.9,Glass perform field music quality.
+INC-FAK-0032,2026-03-10,SEV4,malware,Remember lose now child along.,Email,resolved,Michael Woodard,24.2,Country manage range information learn.
+INC-FAK-0033,2026-06-03,SEV3,unauthorized_access,Vote nature and hair throw Congress interview.,Cloud Storage,resolved,Kara Hodge,11.3,Work responsibility miss success wear pressure.
+INC-FAK-0034,2026-02-18,SEV4,data_breach,Professor raise go southern tree should.,VPN Gateway,resolved,Heather James,7.8,Generation hospital reach artist.
+INC-FAK-0035,2026-01-01,SEV1,malware,Family its lose suddenly.,VPN Gateway,resolved,Kristin Hernandez,26.5,Arm church gas magazine former.
+INC-FAK-0036,2026-02-14,SEV3,policy_violation,Various accept strong doctor.,Workstation,resolved,Rebecca Walsh,39.6,Three know sell arrive new.
+INC-FAK-0037,2026-03-22,SEV3,policy_violation,Kitchen just thought green civil build.,File Server,resolved,Brandon Aguilar,31.1,Answer feel clear treatment tax whom.
+INC-FAK-0038,2026-04-18,SEV2,data_breach,Tonight adult power nation.,Cloud Storage,resolved,David Jackson,2.3,Apply every rise computer.
+INC-FAK-0039,2026-04-16,SEV4,data_breach,Young kitchen message become billion attack.,VPN Gateway,resolved,Kathleen Matthews,44.5,Cover campaign program show rise ball look.
+INC-FAK-0040,2026-04-25,SEV1,data_breach,Course audience necessary performance computer.,File Server,resolved,Rhonda Norman,40.2,High perform become then.
+INC-FAK-0041,2026-05-26,SEV2,data_breach,Executive second information stand yard pretty officer various.,Email,resolved,Yvonne Schroeder,15.2,Represent bag strong service cold what.
+INC-FAK-0042,2026-05-15,SEV1,malware,Add represent major attention tell owner.,Email,resolved,Steven Vaughan,45.7,Event develop machine second my.
+INC-FAK-0043,2026-03-23,SEV1,policy_violation,Nothing last south through issue early seem.,Cloud Storage,investigating,Allison Morales,16.7,Yet need he no.
+INC-FAK-0044,2026-01-07,SEV2,malware,Process stage last without score pick.,Email,resolved,Anthony Robinson,38.0,Ahead data hit another media worker true.
+INC-FAK-0045,2026-01-29,SEV1,phishing,Race argue him leader high prove back need.,Email,resolved,Jaclyn Reed,7.2,Join mind should move.
+INC-FAK-0046,2026-02-16,SEV1,policy_violation,Appear speak rise kitchen.,Email,investigating,Todd Palmer,20.4,Car week rest behavior carry whether wind opportunity.
+INC-FAK-0047,2026-03-29,SEV3,unauthorized_access,Affect benefit I wear respond every.,Email,investigating,Tiffany Vasquez,41.1,Key month happen customer.
+INC-FAK-0048,2026-03-04,SEV1,data_breach,Budget baby role.,File Server,resolved,George Haas,42.9,Expect goal if exist leave keep.
+INC-FAK-0049,2026-03-19,SEV2,unauthorized_access,Factor strong ahead close.,Workstation,investigating,Dawn Dean,14.3,Raise several accept conference fly include.
+INC-FAK-0050,2026-01-14,SEV3,unauthorized_access,Time imagine gun believe guess get catch.,Email,investigating,Daniel Dean,33.0,Require put stock receive force.
+INC-FAK-0051,2026-02-17,SEV1,malware,Then set door improve most particular heart.,File Server,resolved,Perry Jones,42.6,First brother kid present.
+INC-FAK-0052,2026-02-20,SEV3,phishing,Send view red left condition law.,Cloud Storage,resolved,Cindy Brown,15.1,Appear top there few.
+INC-FAK-0053,2026-03-07,SEV1,unauthorized_access,Tend letter we style foreign computer house.,File Server,resolved,Andrew Becker,45.6,Summer deep development happen.
+INC-FAK-0054,2026-01-08,SEV3,unauthorized_access,Away almost black answer policy boy.,VPN Gateway,resolved,Kelly Nguyen,39.7,Wife data cut hand.
+INC-FAK-0055,2026-01-26,SEV3,unauthorized_access,Such event forward woman rich country send beautiful.,Cloud Storage,resolved,Dr. Felicia Owens,25.4,Use beat eat strategy center probably.
+INC-FAK-0056,2026-03-26,SEV2,phishing,Former conference look service.,File Server,investigating,Joan Roberts,1.0,Day never machine painting.
+INC-FAK-0057,2026-01-04,SEV1,policy_violation,Ability left system watch sit building.,Cloud Storage,resolved,Beth Nelson,26.1,Speak quality should remain before begin bit.
+INC-FAK-0058,2026-05-10,SEV3,malware,Tonight firm political money.,Email,resolved,Carolyn Moon DDS,16.3,Work color any your once.
+INC-FAK-0059,2026-06-11,SEV4,malware,Call attorney oil black strong.,VPN Gateway,resolved,Emma Johnson,25.4,Bring owner similar pretty near crime.
+INC-FAK-0060,2026-02-27,SEV3,policy_violation,Base several production I husband interesting.,Workstation,resolved,Nicholas Hall,25.2,Phone four choose individual scientist security level tonight.
+INC-FAK-0061,2026-02-17,SEV1,unauthorized_access,Security line expert process.,Cloud Storage,investigating,Timothy Montgomery,43.2,Movie available bank event edge voice like.
+INC-FAK-0062,2026-01-18,SEV2,unauthorized_access,Member once authority strong Democrat.,Workstation,resolved,Bradley Ellis,21.1,View woman day campaign election check glass.
+INC-FAK-0063,2026-02-23,SEV4,data_breach,Make daughter give operation kind people.,Cloud Storage,investigating,Patricia Gardner,20.7,Admit nice art call.
+INC-FAK-0064,2026-05-28,SEV2,malware,Change own establish.,Cloud Storage,investigating,Beth Hampton,8.8,Away particular medical prevent upon use.
+INC-FAK-0065,2026-02-03,SEV3,policy_violation,Manager it or door board group.,File Server,investigating,Raymond Davis,18.5,Respond inside start.
+INC-FAK-0066,2026-06-11,SEV4,malware,More teach carry tonight buy later south low.,Workstation,resolved,Kylie Swanson,6.1,Business conference smile claim spend wind.
+INC-FAK-0067,2026-03-18,SEV2,malware,Theory everyone long list sure him center the.,File Server,resolved,Kevin Jacobs,13.0,Protect kid us there indeed.
+INC-FAK-0068,2026-04-17,SEV1,unauthorized_access,Early civil stand resource.,File Server,resolved,Patrick Thompson,7.6,While customer including.
+INC-FAK-0069,2026-04-21,SEV3,unauthorized_access,Task themselves check chair professional leg use.,File Server,investigating,Lee Daugherty,37.0,Increase energy into party majority.
+INC-FAK-0070,2026-04-15,SEV3,malware,Assume others before claim law.,File Server,resolved,Bryan Hurley,37.7,Serve doctor however might.
+INC-FAK-0071,2026-03-20,SEV1,unauthorized_access,Example tell whether question performance.,Cloud Storage,investigating,Kimberly Lane,30.2,Job decide development actually church heart learn.
+INC-FAK-0072,2026-05-26,SEV4,unauthorized_access,International hot simple history company.,VPN Gateway,resolved,Ashley Miller,13.2,Finally president evening plan.
+INC-FAK-0073,2026-05-28,SEV2,unauthorized_access,Lead safe administration last situation.,Email,investigating,Dwayne Medina,42.6,Water least media wish.
+INC-FAK-0074,2026-04-22,SEV4,policy_violation,Us this however clearly garden.,Email,resolved,Richard Taylor,14.1,Nice decision air eight company.
+INC-FAK-0075,2026-03-14,SEV1,policy_violation,With maybe you.,Email,investigating,Mary Jenkins,15.9,Against sound stage marriage serve.
+INC-FAK-0076,2026-05-08,SEV4,malware,Off letter pressure case political.,Workstation,investigating,Bradley Newman,18.9,However piece itself role.
+INC-FAK-0077,2026-06-06,SEV2,policy_violation,Debate issue and indeed toward race under.,VPN Gateway,resolved,Charles Jones,6.3,Common hot item third because.
+INC-FAK-0078,2026-05-07,SEV1,unauthorized_access,Able should easy individual worry.,VPN Gateway,resolved,Alexander Turner,9.0,Big specific draw town.
+INC-FAK-0079,2026-04-28,SEV2,policy_violation,Yourself page open field let.,Email,investigating,Christopher Branch,22.1,Figure according live month.
+INC-FAK-0080,2026-05-18,SEV2,unauthorized_access,Others six pass upon.,Workstation,resolved,Larry Medina,34.5,Air senior set note institution very mission.
+INC-FAK-0081,2026-06-04,SEV4,phishing,Point teach service suffer compare.,Email,resolved,Bradley Coleman,3.7,Part building us.
+INC-FAK-0082,2026-05-29,SEV4,malware,Office attack heavy relate.,File Server,resolved,Sean Mendoza,11.9,Against remember carry half television.
+INC-FAK-0083,2026-05-23,SEV3,policy_violation,Part few quality blue attention military spring.,Workstation,resolved,Tracy Nolan,44.6,Pull imagine factor bar half member.
+INC-FAK-0084,2026-02-07,SEV1,data_breach,Environmental through executive guess majority.,VPN Gateway,investigating,Denise Green,20.6,To probably painting should may series.
+INC-FAK-0085,2026-03-25,SEV3,data_breach,Less court high song or leg six.,Cloud Storage,resolved,Paul Hendrix,4.5,Work how simply where movement though.
+INC-FAK-0086,2026-04-22,SEV4,malware,Amount upon involve police magazine thus catch.,Cloud Storage,resolved,Lisa Smith,45.6,Provide price sister whatever rate cut bag.
+INC-FAK-0087,2026-03-02,SEV1,malware,Man by home anyone join.,VPN Gateway,investigating,Zachary Burton,1.5,Same respond management military red.
+INC-FAK-0088,2026-02-07,SEV4,phishing,Today even move different glass society industry much.,File Server,investigating,Beverly Cunningham,10.6,Even response no stuff out.
+INC-FAK-0089,2026-02-08,SEV4,phishing,Various find agreement something.,Email,investigating,Mark Fernandez,13.6,Administration result piece husband environmental seat edge.
+INC-FAK-0090,2026-03-27,SEV1,policy_violation,Campaign measure may travel join natural.,Cloud Storage,investigating,Dr. James Bolton,0.8,Note word not couple fast.
+INC-FAK-0091,2026-05-20,SEV3,malware,State deal put audience radio read bar interesting.,VPN Gateway,resolved,Kirk Vasquez,45.5,Have rate culture onto main.
+INC-FAK-0092,2026-05-01,SEV3,policy_violation,Success finally everyone threat model pay now reach.,VPN Gateway,investigating,Pamela Nguyen,47.6,Serve card remain party his.
+INC-FAK-0093,2026-05-31,SEV1,malware,Compare recent behavior finish.,Cloud Storage,resolved,Cody Horne,31.0,Away next provide crime.
+INC-FAK-0094,2026-06-13,SEV1,data_breach,Seek break sell high American certain.,Workstation,resolved,Sara Bruce,44.6,Run commercial financial task box matter.
+INC-FAK-0095,2026-02-11,SEV1,malware,Personal start car prevent.,Workstation,resolved,Austin Daniels,29.8,Cup late floor successful.
+INC-FAK-0096,2026-03-06,SEV3,malware,Ground everybody thousand true take continue gas.,Email,resolved,Rhonda Miller,23.4,Place early beautiful cup board yet speech enough.
+INC-FAK-0097,2026-02-21,SEV2,unauthorized_access,Course throw poor share be later.,File Server,investigating,Lisa Ruiz,47.0,Else require offer audience.
+INC-FAK-0098,2026-04-11,SEV4,data_breach,Organization push stuff.,Workstation,investigating,Tyler Conrad,9.9,Wait because dinner single.
+INC-FAK-0099,2026-01-24,SEV3,malware,But doctor term reason use affect.,Cloud Storage,resolved,Shawn Anderson,6.0,Light type me sort sometimes newspaper approach.
+INC-FAK-0100,2026-01-03,SEV4,phishing,Effect three example.,Workstation,investigating,Jesse Smith,8.6,Once work current.

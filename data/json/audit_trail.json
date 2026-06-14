@@ -1,0 +1,11 @@
+[
+  {"timestamp": "2024-10-01T08:14:23Z", "action": "document_access", "user": "alice@acmecorp.com", "resource": "hr_policy.pdf", "access_level": "read", "outcome": "granted", "ip": "10.0.1.45"},
+  {"timestamp": "2024-10-01T09:05:01Z", "action": "account_lockout", "user": "admin@acmecorp.com", "resource": "authentication_system", "access_level": "login", "outcome": "denied", "ip": "185.143.223.42", "reason": "brute_force_detection"},
+  {"timestamp": "2024-10-02T10:30:15Z", "action": "role_change", "user": "leo@acmecorp.com", "resource": "access_roles", "access_level": "write", "outcome": "granted", "ip": "10.0.1.78", "changed_by": "frank@acmecorp.com", "old_role": "employee", "new_role": "admin_temp"},
+  {"timestamp": "2024-10-03T14:22:08Z", "action": "data_export", "user": "eve@acmecorp.com", "resource": "compliance_records", "access_level": "export", "outcome": "granted", "ip": "10.0.2.33", "records_exported": 47},
+  {"timestamp": "2024-10-05T11:45:30Z", "action": "document_access", "user": "alice@acmecorp.com", "resource": "security_guidelines.pdf", "access_level": "read", "outcome": "denied", "ip": "10.0.1.45", "reason": "insufficient_clearance"},
+  {"timestamp": "2024-10-10T16:00:00Z", "action": "config_change", "user": "frank@acmecorp.com", "resource": "firewall_rules", "access_level": "write", "outcome": "granted", "ip": "10.0.2.10", "change_ticket": "CHG-2024-0891"},
+  {"timestamp": "2024-10-18T02:15:00Z", "action": "data_access_anomaly", "user": "svc-etl-prod", "resource": "customer_database", "access_level": "read", "outcome": "flagged", "ip": "10.0.3.22", "data_volume_mb": 450, "reason": "unusual_volume"},
+  {"timestamp": "2024-11-15T11:00:00Z", "action": "bulk_download", "user": "hank@acmecorp.com", "resource": "data_warehouse", "access_level": "read", "outcome": "flagged", "ip": "10.0.2.18", "data_volume_mb": 2300, "reason": "pre_departure_activity"},
+  {"timestamp": "2024-12-01T09:00:00Z", "action": "policy_update", "user": "bob@acmecorp.com", "resource": "hr_policy.pdf", "access_level": "write", "outcome": "granted", "ip": "192.168.1.100", "version": "3.2"}
+]

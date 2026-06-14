@@ -1,0 +1,66 @@
+AcmeCorp Platform Architecture Documentation
+Version 2.0 | Classification: INTERNAL | Owner: Engineering
+
+1. SYSTEM OVERVIEW
+
+AcmeCorp's platform runs on a microservices architecture deployed across three AWS regions (us-east-1, eu-west-1, ap-southeast-1). Primary services communicate via gRPC internally and expose REST APIs externally through API Gateway.
+
+2. CORE SERVICES
+
+2.1 User Service
+- Runtime: Python 3.11 / FastAPI
+- Database: PostgreSQL 15 (RDS Multi-AZ)
+- Cache: Redis 7.x cluster
+- Handles: Authentication, user profiles, preferences
+- SLA: 99.95% uptime, p99 latency < 200ms
+
+2.2 Order Service
+- Runtime: Go 1.21
+- Database: PostgreSQL 15 (RDS Multi-AZ)
+- Message Queue: Apache Kafka
+- Handles: Order lifecycle, payment orchestration
+- SLA: 99.99% uptime, p99 latency < 150ms
+
+2.3 Analytics Service
+- Runtime: Python 3.11 / Flask
+- Database: ClickHouse (self-hosted, 3-node cluster)
+- Handles: Reporting, dashboards, data exports
+- SLA: 99.9% uptime, p99 latency < 2s
+
+3. INFRASTRUCTURE
+
+3.1 Kubernetes
+- EKS clusters per region (v1.28)
+- Node groups: m6i.xlarge (general), c6i.2xlarge (compute), r6i.xlarge (memory)
+- Auto-scaling: 3-50 nodes per group based on CPU/memory utilization
+
+3.2 CI/CD Pipeline
+- Source: GitHub Enterprise
+- Build: GitHub Actions + custom runners
+- Artifact: ECR for container images
+- Deploy: ArgoCD for GitOps-based deployment
+- Environments: dev -> staging -> canary -> production
+
+3.3 Monitoring Stack
+- Metrics: Prometheus + Grafana
+- Logs: Fluentd -> OpenSearch
+- Traces: OpenTelemetry -> Jaeger
+- Alerts: PagerDuty integration with escalation policies
+
+4. API SPECIFICATIONS
+
+4.1 Rate Limits
+- Public API: 100 requests/minute per API key
+- Internal API: 10,000 requests/minute per service
+- Admin API: 500 requests/minute per user
+
+4.2 Authentication
+- External: OAuth 2.0 with JWT bearer tokens
+- Internal: mTLS with service mesh (Istio)
+- Admin: SAML SSO via Okta + MFA
+
+5. DATABASE SCHEMA CONVENTIONS
+- All tables include: id (UUID), created_at, updated_at, deleted_at (soft delete)
+- Foreign keys use _id suffix
+- Enum columns stored as VARCHAR with application-level validation
+- PII columns encrypted using AWS KMS envelope encryption
